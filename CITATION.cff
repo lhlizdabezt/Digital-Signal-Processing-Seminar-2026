@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this academic portfolio, cite the repository and preserve team attribution."
+title: "Digital Signal Processing Seminar 2026"
+type: software
+authors:
+  - family-names: "Luong"
+    given-names: "Hai Long"
+  - family-names: "Tran"
+    given-names: "Tan Dat"
+  - family-names: "Nguyen"
+    given-names: "Duc Tin"
+  - family-names: "Nguyen"
+    given-names: "Thanh Phong"
+  - family-names: "Dang"
+    given-names: "Khoi Nguyen"
+  - family-names: "Huynh"
+    given-names: "Phuong Anh"
+repository-code: "https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026"
+url: "https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/releases/latest"
+version: "1.0.0"
+date-released: "2026-08-24"
+keywords:
+  - digital signal processing
+  - MATLAB
+  - Jupyter
+  - cross-correlation
+  - FFT
+  - equalization
+  - audio filtering
+  - ECG filtering

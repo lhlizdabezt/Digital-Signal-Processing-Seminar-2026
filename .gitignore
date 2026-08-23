@@ -1,0 +1,36 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.tmp
+~$*
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+codegen/
+
+# Local build and QA output
+build/
+dist/
+preview/
+_work/
+_tmp/
+*.log
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+

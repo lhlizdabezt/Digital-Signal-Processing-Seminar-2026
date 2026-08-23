@@ -1,0 +1,154 @@
+# Digital Signal Processing Seminar 2026
+
+<p align="center">
+  <img src="assets/dsp-seminar-hero.svg" alt="Digital Signal Processing Seminar 2026: five verified MATLAB and Jupyter studies" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/actions/workflows/validate.yml"><img alt="Repository validation" src="https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/actions/workflows/validate.yml/badge.svg"></a>
+  <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-R2024a-0076A8?logo=mathworks&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-notebook-F37626?logo=jupyter&logoColor=white">
+  <img alt="Project status" src="https://img.shields.io/badge/status-complete-1F6F5C">
+</p>
+
+This repository documents five course-aligned digital signal processing studies completed by a six-member seminar team at VNUHCM - University of Science. It combines MATLAB implementations, one executed Jupyter notebook, reproducible data, generated figures, audio evidence, and reviewed English reports.
+
+The repository is a coursework record, not a production DSP library. Claims are limited to the supplied teaching material, source files, generated outputs, and checks described in [Verification](#verification).
+
+## Project overview
+
+| Study | Engineering question | Method | Evidence |
+|---|---|---|---|
+| Speech command recognition | Can two recorded commands be distinguished after controlled noise injection? | Mean removal, energy normalization, and normalized cross-correlation | [MATLAB source](01_Speech_Command_Recognition/Topic01_Speech_Command_Recognition.m) and [report](01_Speech_Command_Recognition/Topic01_Report.pdf) |
+| Music-note synthesis and analysis | Does the generated B note produce the expected dominant spectral component? | Equal-tempered synthesis, FFT, one-sided magnitude spectrum, and WAV export | [MATLAB source](02_Music_Note_Generation_and_Analysis/Topic02_Music_Note_Generation_and_Analysis.m), [plot](02_Music_Note_Generation_and_Analysis/outputs/topic02_b_note_analysis.png), and [report](02_Music_Note_Generation_and_Analysis/Topic02_Report.pdf) |
+| Linear equalizer | How does truncation length affect a causal inverse-series equalizer? | Convolution, finite inverse sequence, attenuation/noise study, and pilot-based estimation | [MATLAB source](03_Linear_Equalizer/Topic03_Linear_Equalizer.m), [result figures](03_Linear_Equalizer/outputs), and [report](03_Linear_Equalizer/Topic03_Report.pdf) |
+| Audio low-pass filtering | How do first-order FIR and IIR filters change a noisy stereo recording? | Manual coefficient derivation, software comparison, frequency response, and WAV output | [MATLAB source](04_Audio_Low_Pass_Filter/Topic04_Audio_Low_Pass_Filter.m), [audio extractor](04_Audio_Low_Pass_Filter/extract_aup3_audio.py), and [report](04_Audio_Low_Pass_Filter/Topic04_Report.pdf) |
+| ECG notch filtering | How does Butterworth prototype order affect suppression of injected 50 Hz interference? | Manual low-pass-to-bandstop transformation, bilinear mapping, and FFT-based comparison | [MATLAB source](05_ECG_Notch_Filter/Topic05_ECG_Notch_Filter.m), [Jupyter notebook](05_ECG_Notch_Filter/Topic05_ECG_Notch_Filter.ipynb), [figures](05_ECG_Notch_Filter/outputs), and [report](05_ECG_Notch_Filter/Topic05_Report.pdf) |
+
+<p align="center">
+  <img src="assets/dsp-seminar-motion.gif" alt="Animated overview of the five DSP studies and their generated evidence" width="92%">
+</p>
+
+## Repository map
+
+```text
+.
+|-- 00_Master_Report/
+|-- 01_Speech_Command_Recognition/
+|-- 02_Music_Note_Generation_and_Analysis/
+|-- 03_Linear_Equalizer/
+|-- 04_Audio_Low_Pass_Filter/
+|-- 05_ECG_Notch_Filter/
+|-- assets/
+|-- docs/
+`-- scripts/
+```
+
+Each topic directory keeps the implementation beside its report and generated evidence. The consolidated [master report](00_Master_Report/Final_Seminar_2026_Master_Report.pdf) provides the full seminar narrative.
+
+## Run the studies
+
+### Requirements
+
+- MATLAB with Signal Processing Toolbox for the MATLAB studies.
+- Python 3.10 or later with NumPy for the Audacity extraction utility.
+- JupyterLab or Jupyter Notebook for the ECG notebook.
+- A microphone for the live speech-command experiment.
+
+### MATLAB workflow
+
+1. Clone the repository.
+2. Open one numbered topic directory in MATLAB.
+3. Run its `TopicXX_*.m` file.
+4. Compare the generated files in `outputs/` with the checked-in evidence.
+5. Read the matching PDF for assumptions, equations, parameters, and interpretation.
+
+Example:
+
+```matlab
+cd 03_Linear_Equalizer
+run Topic03_Linear_Equalizer.m
+```
+
+### ECG notebook
+
+```bash
+jupyter notebook 05_ECG_Notch_Filter/Topic05_ECG_Notch_Filter.ipynb
+```
+
+The notebook reads `05_ECG_Notch_Filter/data/100m.mat` and reproduces the order-comparison figures.
+
+### Audio extraction utility
+
+The included repository already contains `Music.wav`. If you have the original Audacity project, reconstruct the WAV without modifying the AUP3 database:
+
+```bash
+python 04_Audio_Low_Pass_Filter/extract_aup3_audio.py path/to/Nhac.aup3 04_Audio_Low_Pass_Filter/Music.wav
+```
+
+## Verification
+
+The repository check validates required artifacts, notebook JSON, WAV readability, PNG signatures and dimensions, file-size limits, and common credential-file hazards. Run it locally with:
+
+```bash
+python scripts/verify_repository.py
+```
+
+The technical review boundary is explicit:
+
+- Topics 2 through 5 were regenerated from the supplied inputs during submission review.
+- Topic 1 is an interactive microphone experiment and must be repeated on the user's machine.
+- MATLAB and GNU Octave were not installed on the review machine. MATLAB files received static review and independent numerical equivalence checks, not a native-execution claim.
+- The GitHub workflow checks repository integrity. It does not claim MATLAB numerical equivalence.
+
+See [docs/VERIFICATION.md](docs/VERIFICATION.md) for the detailed checklist and known limits.
+
+## Academic scope and team
+
+This work was prepared for the 2026 Digital Signal Processing seminar, class `24DTV_DKD1`, under Dr. Dang Le Khoa and MSc. Nguyen Thai Cong Nghia.
+
+Seminar team:
+
+- Luong Hai Long
+- Tran Tan Dat
+- Nguyen Duc Tin
+- Nguyen Thanh Phong
+- Dang Khoi Nguyen
+- Huynh Phuong Anh
+
+The repository preserves team authorship and does not represent the work as a solo project. See [ACADEMIC_INTEGRITY.md](ACADEMIC_INTEGRITY.md) before reusing any material.
+
+Student identifiers are replaced with `Withheld` in the public DOCX and PDF reports. Names and team attribution are retained so that authorship remains clear without publishing institutional identifiers.
+
+## FAQ
+
+### Is this a reusable DSP package?
+
+No. It is a structured academic portfolio containing five bounded studies and their evidence.
+
+### Why are both DOCX and PDF reports included?
+
+PDF files provide stable review artifacts. DOCX files preserve the editable course submission source.
+
+### Why do the reports show `Withheld` for student IDs?
+
+The public release protects institutional identifiers while preserving the team names and technical record. The submitted course copies remain unchanged outside this repository.
+
+### Why is Topic 1 not fully automated?
+
+Its assigned workflow requires three live recordings. The code performs deterministic scoring and noise-energy checks after recording.
+
+### Why are there no external citations in the reports?
+
+The seminar handout and course lectures defined the allowed terminology, equations, and methods. The reports intentionally stay within that teaching scope.
+
+### Can I submit this work for another course?
+
+No. Use it to study methods, repository organization, and verification practice. Do not present the team's work as your own.
+
+## Contact
+
+Luong Hai Long  
+Electronics and Telecommunications Engineering, VNUHCM - University of Science  
+[LinkedIn](https://www.linkedin.com/in/lhlizdabezt) | [GitHub](https://github.com/lhlizdabezt) | [Email](mailto:luonghailong.work@gmail.com)

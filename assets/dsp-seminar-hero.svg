@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Digital Signal Processing Seminar 2026</title>
+  <desc id="desc">Five verified MATLAB and Jupyter studies covering correlation, FFT, equalization, audio filtering, and ECG filtering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07131f"/>
+      <stop offset="1" stop-color="#102b3d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39b9a5"/>
+      <stop offset="1" stop-color="#6ad7c5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="30" fill="url(#bg)"/>
+  <rect x="54" y="48" width="12" height="324" rx="6" fill="url(#accent)"/>
+  <text x="104" y="96" fill="#6ad7c5" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2">VNUHCM UNIVERSITY OF SCIENCE</text>
+  <text x="104" y="162" fill="#f1f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Digital Signal Processing</text>
+  <text x="104" y="215" fill="#f1f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="600">Seminar 2026</text>
+  <text x="104" y="262" fill="#a9bdc9" font-family="Segoe UI, Arial, sans-serif" font-size="23">MATLAB  |  Python  |  Jupyter  |  Reviewed English reports</text>
+  <text x="104" y="320" fill="#d9e7ef" font-family="Segoe UI, Arial, sans-serif" font-size="20">Correlation</text>
+  <text x="254" y="320" fill="#d9e7ef" font-family="Segoe UI, Arial, sans-serif" font-size="20">FFT</text>
+  <text x="327" y="320" fill="#d9e7ef" font-family="Segoe UI, Arial, sans-serif" font-size="20">Equalization</text>
+  <text x="486" y="320" fill="#d9e7ef" font-family="Segoe UI, Arial, sans-serif" font-size="20">Audio LPF</text>
+  <text x="616" y="320" fill="#d9e7ef" font-family="Segoe UI, Arial, sans-serif" font-size="20">ECG Notch</text>
+  <g transform="translate(810 76)">
+    <rect width="310" height="268" rx="24" fill="#0b1c2b" stroke="#315267" stroke-width="2"/>
+    <rect x="28" y="30" width="254" height="42" rx="10" fill="#16354a"/>
+    <text x="52" y="58" fill="#b8ccd7" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">FIVE EVIDENCE TRACKS</text>
+    <g fill="#39b9a5">
+      <rect x="30" y="98" width="58" height="58" rx="12"/>
+      <rect x="100" y="98" width="58" height="58" rx="12" opacity="0.88"/>
+      <rect x="170" y="98" width="58" height="58" rx="12" opacity="0.76"/>
+      <rect x="240" y="98" width="42" height="58" rx="12" opacity="0.64"/>
+      <rect x="30" y="168" width="252" height="70" rx="12" opacity="0.18"/>
+    </g>
+    <text x="50" y="134" fill="#07131f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">01</text>
+    <text x="120" y="134" fill="#07131f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">02</text>
+    <text x="190" y="134" fill="#07131f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">03</text>
+    <text x="249" y="134" fill="#07131f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">04</text>
+    <text x="48" y="197" fill="#dbe9f0" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">05</text>
+    <text x="88" y="197" fill="#dbe9f0" font-family="Segoe UI, Arial, sans-serif" font-size="18">Manual notch filtering</text>
+    <text x="48" y="221" fill="#91aab8" font-family="Segoe UI, Arial, sans-serif" font-size="15">Source, report, data, and figures</text>
+  </g>
+</svg>
