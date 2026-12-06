@@ -12,7 +12,7 @@
 <line class="axis" x1="68" y1="274.00" x2="733" y2="274.00" marker-end="url(#arrow)"/>
 <line class="axis" x1="175.83" y1="274" x2="175.83" y2="58" marker-end="url(#arrow)"/>
 <text class="label" x="739" y="279.00">n</text>
-<text class="label" x="189.83" y="50">x[n]</text>
+<text class="label" x="163.83" y="53" text-anchor="end">x[n]</text>
 <line class="axis" x1="68.00" y1="269.00" x2="68.00" y2="279.00"/>
 <text class="small" x="68.00" y="312" text-anchor="middle">-1</text>
 <line class="axis" x1="175.83" y1="269.00" x2="175.83" y2="279.00"/>

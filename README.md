@@ -54,6 +54,12 @@ The repository is a coursework record, not a production DSP library. Claims are 
 
 Each topic directory keeps the implementation beside its report and generated evidence. The consolidated [master report](00_Master_Report/Final_Seminar_2026_Master_Report.pdf) provides the full seminar narrative.
 
+### Seminar presentation
+
+The eight-slide English public edition covers the five studies, credits all six team members, and links each result to its implementation and report. The ECG comparison uses the validated order sweep from the executed notebook. Download the [editable PowerPoint](seminar/Digital-Signal-Processing-Seminar.pptx) or [slide PDF](seminar/Digital-Signal-Processing-Seminar.pdf).
+
+[![Seminar slide comparing ECG waveform error and pole magnitude for four Butterworth prototypes](assets/ecg-order-selection-slide.png)](seminar/Digital-Signal-Processing-Seminar.pdf)
+
 ### Coursework reports
 
 The first two reports document Luong Hai Long’s individual work. The sampling report retains its submitted Vietnamese text. The six-member group completed the transform and filter-design reports.
