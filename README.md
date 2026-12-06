@@ -54,6 +54,17 @@ The repository is a coursework record, not a production DSP library. Claims are 
 
 Each topic directory keeps the implementation beside its report and generated evidence. The consolidated [master report](00_Master_Report/Final_Seminar_2026_Master_Report.pdf) provides the full seminar narrative.
 
+### Individual coursework
+
+Luong Hai Long's worked reports document the discrete-time foundations used in the seminar. The sampling report preserves its submitted Vietnamese text.
+
+| Report | Topics | Editable source |
+| --- | --- | --- |
+| [Sampling and Aliasing](coursework/Sampling-and-Aliasing.pdf) | Nyquist rate, signed alias frequency, and ideal reconstruction | [Typst](coursework/Sampling-and-Aliasing.typ) |
+| [Discrete-Time Signals and Systems](coursework/Discrete-Time-Signals-and-Systems.pdf) | Shifted impulses, difference equations, block diagrams, linearity, time invariance, and causality | [Typst](coursework/Discrete-Time-Signals-and-Systems.typ) and [diagrams](coursework/hw2_assets) |
+
+Rebuild either report with `typst compile coursework/<title>.typ`. Use the source filename from the table in place of `<title>`.
+
 ## Run the studies
 
 ### Requirements

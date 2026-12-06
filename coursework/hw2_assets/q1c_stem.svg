@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+<style>text{font-family:"Times New Roman",serif;font-size:18px;fill:#111827}.small{font-size:15px}.label{font-style:italic;font-size:20px}.axis{stroke:#374151;stroke-width:1.6}.grid{stroke:#e5e7eb;stroke-width:1}.stem{stroke:#111827;stroke-width:2.2}.dot{fill:#111827}.zero{fill:#ffffff;stroke:#111827;stroke-width:1.8}.box{fill:#f8fafc;stroke:#1f2937;stroke-width:1.5;rx:6;ry:6}.gain{fill:#eff6ff;stroke:#1d4ed8;stroke-width:1.5;rx:6;ry:6}.sum{fill:#ffffff;stroke:#111827;stroke-width:1.6}.wire{stroke:#111827;stroke-width:1.8;fill:none}</style>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#111827"/></marker></defs>
+<rect width="760" height="330" fill="white"/>
+<text x="380.0" y="26" text-anchor="middle">Q1(c) nonzero samples</text>
+<line class="grid" x1="68" y1="274.00" x2="715" y2="274.00"/>
+<text class="small" x="56" y="279.00" text-anchor="end">-5</text>
+<line class="grid" x1="68" y1="248.75" x2="715" y2="248.75"/>
+<text class="small" x="56" y="253.75" text-anchor="end">-4</text>
+<line class="grid" x1="68" y1="223.50" x2="715" y2="223.50"/>
+<text class="small" x="56" y="228.50" text-anchor="end">-3</text>
+<line class="grid" x1="68" y1="198.25" x2="715" y2="198.25"/>
+<text class="small" x="56" y="203.25" text-anchor="end">-2</text>
+<line class="grid" x1="68" y1="173.00" x2="715" y2="173.00"/>
+<text class="small" x="56" y="178.00" text-anchor="end">-1</text>
+<line class="grid" x1="68" y1="122.50" x2="715" y2="122.50"/>
+<text class="small" x="56" y="127.50" text-anchor="end">1</text>
+<line class="grid" x1="68" y1="97.25" x2="715" y2="97.25"/>
+<text class="small" x="56" y="102.25" text-anchor="end">2</text>
+<line class="grid" x1="68" y1="72.00" x2="715" y2="72.00"/>
+<text class="small" x="56" y="77.00" text-anchor="end">3</text>
+<line class="axis" x1="68" y1="147.75" x2="733" y2="147.75" marker-end="url(#arrow)"/>
+<line class="axis" x1="326.80" y1="274" x2="326.80" y2="58" marker-end="url(#arrow)"/>
+<text class="label" x="739" y="152.75">n</text>
+<text class="label" x="340.80" y="50">x[n]</text>
+<line class="axis" x1="68.00" y1="142.75" x2="68.00" y2="152.75"/>
+<text class="small" x="68.00" y="312" text-anchor="middle">-4</text>
+<line class="axis" x1="132.70" y1="142.75" x2="132.70" y2="152.75"/>
+<text class="small" x="132.70" y="312" text-anchor="middle">-3</text>
+<line class="axis" x1="197.40" y1="142.75" x2="197.40" y2="152.75"/>
+<text class="small" x="197.40" y="312" text-anchor="middle">-2</text>
+<line class="axis" x1="262.10" y1="142.75" x2="262.10" y2="152.75"/>
+<text class="small" x="262.10" y="312" text-anchor="middle">-1</text>
+<line class="axis" x1="326.80" y1="142.75" x2="326.80" y2="152.75"/>
+<text class="small" x="326.80" y="312" text-anchor="middle">0</text>
+<line class="axis" x1="391.50" y1="142.75" x2="391.50" y2="152.75"/>
+<text class="small" x="391.50" y="312" text-anchor="middle">1</text>
+<line class="axis" x1="456.20" y1="142.75" x2="456.20" y2="152.75"/>
+<text class="small" x="456.20" y="312" text-anchor="middle">2</text>
+<line class="axis" x1="520.90" y1="142.75" x2="520.90" y2="152.75"/>
+<text class="small" x="520.90" y="312" text-anchor="middle">3</text>
+<line class="axis" x1="585.60" y1="142.75" x2="585.60" y2="152.75"/>
+<text class="small" x="585.60" y="312" text-anchor="middle">4</text>
+<line class="axis" x1="650.30" y1="142.75" x2="650.30" y2="152.75"/>
+<text class="small" x="650.30" y="312" text-anchor="middle">5</text>
+<line class="axis" x1="715.00" y1="142.75" x2="715.00" y2="152.75"/>
+<text class="small" x="715.00" y="312" text-anchor="middle">6</text>
+<line class="stem" x1="132.70" y1="147.75" x2="132.70" y2="97.25"/>
+<circle class="dot" cx="132.70" cy="97.25" r="4.4"/>
+<text class="small" x="132.70" y="87.25" text-anchor="middle">2</text>
+<line class="stem" x1="262.10" y1="147.75" x2="262.10" y2="160.38"/>
+<circle class="dot" cx="262.10" cy="160.38" r="4.4"/>
+<text class="small" x="262.10" y="182.38" text-anchor="middle">-0.5</text>
+<line class="stem" x1="456.20" y1="147.75" x2="456.20" y2="274.00"/>
+<circle class="dot" cx="456.20" cy="274.00" r="4.4"/>
+<text class="small" x="456.20" y="296.00" text-anchor="middle">-5</text>
+<line class="stem" x1="650.30" y1="147.75" x2="650.30" y2="248.75"/>
+<circle class="dot" cx="650.30" cy="248.75" r="4.4"/>
+<text class="small" x="650.30" y="270.75" text-anchor="middle">-4</text>
+<circle class="zero" cx="68.00" cy="147.75" r="3.8"/>
+<circle class="zero" cx="197.40" cy="147.75" r="3.8"/>
+<circle class="zero" cx="326.80" cy="147.75" r="3.8"/>
+<circle class="zero" cx="391.50" cy="147.75" r="3.8"/>
+<circle class="zero" cx="520.90" cy="147.75" r="3.8"/>
+<circle class="zero" cx="585.60" cy="147.75" r="3.8"/>
+<circle class="zero" cx="715.00" cy="147.75" r="3.8"/>
+</svg>
