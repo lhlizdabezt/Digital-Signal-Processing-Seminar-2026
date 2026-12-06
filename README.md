@@ -27,8 +27,15 @@ The repository is a coursework record, not a production DSP library. Claims are 
 | ECG notch filtering | How does Butterworth prototype order affect suppression of injected 50 Hz interference? | Manual low-pass-to-bandstop transformation, bilinear mapping, and FFT-based comparison | [MATLAB source](05_ECG_Notch_Filter/Topic05_ECG_Notch_Filter.m), [Jupyter notebook](05_ECG_Notch_Filter/Topic05_ECG_Notch_Filter.ipynb), [figures](05_ECG_Notch_Filter/outputs), and [report](05_ECG_Notch_Filter/Topic05_Report.pdf) |
 
 <p align="center">
-  <img src="assets/dsp-seminar-motion.gif" alt="Animated overview of the five DSP studies and their generated evidence" width="92%">
+  <img src="assets/dsp-seminar-motion.gif" alt="Rotating preview of five generated seminar plots" width="92%">
 </p>
+
+## Selected results
+
+| Truncated inverse equalizer | Butterworth notch response |
+|---|---|
+| ![Stem plots comparing truncated equalizer lengths 2, 3, and 5](03_Linear_Equalizer/outputs/topic03_equalizer_lengths.png) | ![Designed digital notch responses for four Butterworth prototype orders](05_ECG_Notch_Filter/outputs/topic05_frequency_response.png) |
+| Section 3 compares the leading recovered samples and the residual tail for each length. | Section 5 compares notch responses at 50 Hz and reports waveform error against the supplied ECG record. |
 
 ## Repository map
 
@@ -99,7 +106,7 @@ The technical review boundary is explicit:
 
 - Topics 2 through 5 were regenerated from the supplied inputs during submission review.
 - Topic 1 is an interactive microphone experiment and must be repeated on the user's machine.
-- MATLAB and GNU Octave were not installed on the review machine. MATLAB files received static review and independent numerical equivalence checks, not a native-execution claim.
+- A December 2026 run in MATLAB R2025b completed Topics 3–5 from the checked-in scripts and inputs. The run reproduced the leading pilot-equalized samples, the first-order audio coefficient comparison, and the ECG prototype order comparison.
 - The GitHub workflow checks repository integrity. It does not claim MATLAB numerical equivalence.
 
 See [docs/VERIFICATION.md](docs/VERIFICATION.md) for the detailed checklist and known limits.

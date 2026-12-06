@@ -36,8 +36,14 @@ Before publication, the six DOCX files were inspected at the OOXML level and the
 - The five reports were aligned to the supplied seminar handout and course lectures.
 - Topics 2 through 5 were independently regenerated during submission preparation.
 - Topic 1 requires microphone input and therefore remains an interactive experiment.
-- MATLAB and GNU Octave were unavailable on the review machine. The MATLAB files were statically reviewed and checked through independent calculations where practical.
+- Initial submission preparation used static and independent numerical checks. A December 2026 MATLAB R2025b run separately exercised the checked-in scripts for Topics 3–5.
 - The automated repository check is not a replacement for native MATLAB execution.
+
+| Native run | Observed output |
+|---|---|
+| Topic 3 | The pilot-based equalizer recovered the leading sequence `[5, 6, 7]` and retained a residual tail. |
+| Topic 4 | At 44.1 kHz, the maximum difference between manually derived and toolbox first-order IIR coefficients was `5.551e-17`. |
+| Topic 5 | On the supplied ECG segment with injected 50 Hz interference, prototype order 1 had the lowest post-transient waveform RMSE among the four tested orders. |
 
 ## Reproduction checklist
 

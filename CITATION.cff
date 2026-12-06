@@ -16,9 +16,9 @@ authors:
   - family-names: "Huynh"
     given-names: "Phuong Anh"
 repository-code: "https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026"
-url: "https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/releases/latest"
-version: "1.0.1"
-date-released: "2026-08-29"
+url: "https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/releases/tag/v1.0.2"
+version: "1.0.2"
+date-released: "2026-12-07"
 keywords:
   - digital signal processing
   - MATLAB

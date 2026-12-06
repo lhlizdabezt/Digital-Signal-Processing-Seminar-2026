@@ -73,32 +73,22 @@ def make_slide(title: str, subtitle: str, source_path: Path, index: int) -> Imag
     draw.text((102, 82), "DIGITAL SIGNAL PROCESSING SEMINAR 2026", font=font(21, True), fill=ACCENT)
     draw.text((102, 126), title, font=font(42, True), fill=TEXT)
     draw.text((102, 184), subtitle, font=font(22), fill=MUTED)
-    draw.text((1030, 84), f"{index + 1}/5", font=font(20, True), fill=MUTED)
+    draw.text((1030, 84), f"{index + 1}/{len(SLIDES)}", font=font(20, True), fill=MUTED)
 
-    plot = fit_image(Image.open(source_path), (1010, 320))
+    with Image.open(source_path) as source:
+        plot = fit_image(source, (1010, 320))
     frame.paste(plot, (102, 232))
     return frame
 
 
-def fade_sequence(slide: Image.Image) -> list[Image.Image]:
-    blank = Image.new("RGB", SIZE, BACKGROUND)
-    frames = [slide.copy() for _ in range(8)]
-    frames.extend(Image.blend(slide, blank, step / 5) for step in range(1, 5))
-    frames.append(blank)
-    return frames
-
-
 def main() -> None:
-    slides = [make_slide(*slide, index) for index, slide in enumerate(SLIDES)]
-    frames: list[Image.Image] = []
-    for slide in slides:
-        frames.extend(fade_sequence(slide))
+    frames = [make_slide(*slide, index) for index, slide in enumerate(SLIDES)]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     frames[0].save(
         OUTPUT,
         save_all=True,
         append_images=frames[1:],
-        duration=120,
+        duration=2400,
         loop=0,
         optimize=True,
         disposal=2,

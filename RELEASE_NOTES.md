@@ -1,17 +1,7 @@
-# v1.0.1 - Publication QA update
+# Digital Signal Processing Seminar v1.0.2
 
-This patch aligns the citation metadata with the published release sequence. It does not change the seminar code, data, reports, generated figures, audio evidence, team attribution, or stated verification boundary.
+- Added source-linked equalizer and ECG notch figures to the README.
+- Updated the preview to hold each original plot at full contrast.
+- Recorded a MATLAB R2025b rerun of the linear equalization, audio low-pass, and ECG notch studies.
 
-## v1.0.0 - Reviewed seminar portfolio
-
-This release publishes the clean English seminar package for five Digital Signal Processing studies:
-
-- speech command recognition by normalized cross-correlation;
-- music-note generation and FFT analysis;
-- truncated linear equalization;
-- first-order audio low-pass filtering;
-- manual Butterworth ECG notch filtering.
-
-Release assets include the consolidated PDF report and a source snapshot. The repository also contains individual reports, generated figures, audio evidence, MATLAB sources, the ECG notebook, and a deterministic repository-integrity check.
-
-The release records a six-member team project. Native MATLAB execution is not claimed on the review machine; see `docs/VERIFICATION.md` for the exact boundary.
+The five submitted studies, included source and data, and reviewed public reports remain available.
