@@ -1,3 +1,9 @@
+# Digital Signal Processing Seminar v1.0.5
+
+- Added the six-member team's 11-page FIR and IIR filter-design report, including 157 editable equations in the Word file. The public copies preserve the bylines and omit institutional identifiers.
+- Checked the rounded coefficients of four windowed FIR designs and four prewarped Butterworth IIR designs. The IIR checks cover six half-power edge responses and four pole sets.
+- Included a static frequency-response plot and the Python script that regenerates it.
+
 # Digital Signal Processing Seminar v1.0.4
 
 - Published the group’s 28-page worked report covering DTFT, DFT, FFT, convolution, and z-transform analysis. The Word file retains 378 editable equations.

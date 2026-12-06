@@ -56,26 +56,32 @@ Each topic directory keeps the implementation beside its report and generated ev
 
 ### Coursework reports
 
-The first two reports document Luong Hai Long’s individual work. The sampling report retains its submitted Vietnamese text. The third report records the group’s worked transform problems.
+The first two reports document Luong Hai Long’s individual work. The sampling report retains its submitted Vietnamese text. The six-member group completed the transform and filter-design reports.
 
 | Report | Topics | Editable source |
 | --- | --- | --- |
 | [Sampling and Aliasing](coursework/Sampling-and-Aliasing.pdf) | Nyquist rate, signed alias frequency, and ideal reconstruction | [Typst](coursework/Sampling-and-Aliasing.typ) |
 | [Discrete-Time Signals and Systems](coursework/Discrete-Time-Signals-and-Systems.pdf) | Shifted impulses, difference equations, block diagrams, linearity, time invariance, and causality | [Typst](coursework/Discrete-Time-Signals-and-Systems.typ) and [diagrams](coursework/hw2_assets) |
 | [Discrete-Time Fourier and z-Transforms](coursework/Discrete-Time-Fourier-and-z-Transforms.pdf) | DTFT, DFT, radix-2 FFT, circular convolution, regions of convergence, and causal stability | [Word with editable equations](coursework/Discrete-Time-Fourier-and-z-Transforms.docx) and [figure script](coursework/build_transform_figures.py) |
+| [FIR and IIR Filter Design](coursework/FIR-and-IIR-Filter-Design.pdf) | Windowed FIR coefficients, Butterworth prototypes, bilinear transformation, prewarping, and pole stability | [Word with editable equations](coursework/FIR-and-IIR-Filter-Design.docx) and [response checks](coursework/build_filter_figure.py) |
 
-Use `typst compile` with the source paths in the table to rebuild the individual reports. Open the group report in Microsoft Word to edit its equations. Use the PDF as the page-layout reference.
+Use `typst compile` with the source paths in the table to rebuild the individual reports. Open the group reports in Microsoft Word to edit their equations. Use the PDFs as the page-layout reference.
 
 | Linear and circular convolution | Pole-zero analysis |
 |---|---|
 | ![Stem plots comparing linear and circular convolution for three cases](coursework/transform_figures/week5_linear_circular_convolution.png) | ![Four pole-zero plots with the unit circle and stability verdicts](coursework/transform_figures/week6_pole_zero_plots.png) |
 | Zero-padding to seven samples makes the circular result match linear convolution in the third case. | The pole locations show which of the four causal systems satisfy the unit-circle criterion for stability. |
 
-Regenerate all four figures with Python, NumPy, and Matplotlib.
+![Magnitude responses of four Butterworth IIR filters over 0 to 45 Hz](coursework/filter_figures/iir-prewarped-responses.png)
+
+At a 90 Hz sample rate, the low-pass and high-pass designs cross the gray half-power line at 15 Hz. The band-pass and band-stop designs cross it at 10 Hz and 30 Hz. The script also checks the six-decimal coefficients and verifies that each pole lies inside the unit circle.
+
+Regenerate the coursework figures with Python, NumPy, and Matplotlib.
 
 ```bash
 python -m pip install numpy matplotlib
 python coursework/build_transform_figures.py
+python coursework/build_filter_figure.py
 ```
 
 ## Run the studies
