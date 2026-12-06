@@ -17,6 +17,13 @@ GITHUB_FILE_LIMIT = 100 * 1024 * 1024
 REQUIRED_FILES = (
     "00_Master_Report/Final_Seminar_2026_Master_Report.docx",
     "00_Master_Report/Final_Seminar_2026_Master_Report.pdf",
+    "coursework/Discrete-Time-Fourier-and-z-Transforms.docx",
+    "coursework/Discrete-Time-Fourier-and-z-Transforms.pdf",
+    "coursework/build_transform_figures.py",
+    "coursework/transform_figures/week4_frequency_domain_checks.png",
+    "coursework/transform_figures/week5_linear_circular_convolution.png",
+    "coursework/transform_figures/week5_dit_fft_checks.png",
+    "coursework/transform_figures/week6_pole_zero_plots.png",
     "01_Speech_Command_Recognition/Topic01_Speech_Command_Recognition.m",
     "01_Speech_Command_Recognition/Topic01_Report.docx",
     "01_Speech_Command_Recognition/Topic01_Report.pdf",

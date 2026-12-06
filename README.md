@@ -54,16 +54,29 @@ The repository is a coursework record, not a production DSP library. Claims are 
 
 Each topic directory keeps the implementation beside its report and generated evidence. The consolidated [master report](00_Master_Report/Final_Seminar_2026_Master_Report.pdf) provides the full seminar narrative.
 
-### Individual coursework
+### Coursework reports
 
-Luong Hai Long's worked reports document the discrete-time foundations used in the seminar. The sampling report preserves its submitted Vietnamese text.
+The first two reports document Luong Hai Long’s individual work. The sampling report retains its submitted Vietnamese text. The third report records the group’s worked transform problems.
 
 | Report | Topics | Editable source |
 | --- | --- | --- |
 | [Sampling and Aliasing](coursework/Sampling-and-Aliasing.pdf) | Nyquist rate, signed alias frequency, and ideal reconstruction | [Typst](coursework/Sampling-and-Aliasing.typ) |
 | [Discrete-Time Signals and Systems](coursework/Discrete-Time-Signals-and-Systems.pdf) | Shifted impulses, difference equations, block diagrams, linearity, time invariance, and causality | [Typst](coursework/Discrete-Time-Signals-and-Systems.typ) and [diagrams](coursework/hw2_assets) |
+| [Discrete-Time Fourier and z-Transforms](coursework/Discrete-Time-Fourier-and-z-Transforms.pdf) | DTFT, DFT, radix-2 FFT, circular convolution, regions of convergence, and causal stability | [Word with editable equations](coursework/Discrete-Time-Fourier-and-z-Transforms.docx) and [figure script](coursework/build_transform_figures.py) |
 
-Rebuild either report with `typst compile coursework/<title>.typ`. Use the source filename from the table in place of `<title>`.
+Use `typst compile` with the source paths in the table to rebuild the individual reports. Open the group report in Microsoft Word to edit its equations. Use the PDF as the page-layout reference.
+
+| Linear and circular convolution | Pole-zero analysis |
+|---|---|
+| ![Stem plots comparing linear and circular convolution for three cases](coursework/transform_figures/week5_linear_circular_convolution.png) | ![Four pole-zero plots with the unit circle and stability verdicts](coursework/transform_figures/week6_pole_zero_plots.png) |
+| Zero-padding to seven samples makes the circular result match linear convolution in the third case. | The pole locations show which of the four causal systems satisfy the unit-circle criterion for stability. |
+
+Regenerate all four figures with Python, NumPy, and Matplotlib.
+
+```bash
+python -m pip install numpy matplotlib
+python coursework/build_transform_figures.py
+```
 
 ## Run the studies
 
