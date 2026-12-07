@@ -1,3 +1,13 @@
+# Digital Signal Processing Seminar v1.0.7
+
+- Published a two-page worked example adapted from the team's July 2026 seminar presentation. It derives the complete Topic 3 outputs for three finite inverse lengths and separates finite-filter stability from stability of the exact causal inverse.
+- Included the editable Typst source and retained the reviewed seminar presentation and prior coursework report.
+
+# Digital Signal Processing Seminar v1.0.6
+
+- Published the eight-slide English seminar presentation with editable PowerPoint source, speaker notes, and links to the five studies.
+- Updated the ECG comparison to use the executed notebook's four-order sweep.
+
 # Digital Signal Processing Seminar v1.0.5
 
 - Added the six-member team's 11-page FIR and IIR filter-design report, including 157 editable equations in the Word file. The public copies preserve the bylines and omit institutional identifiers.

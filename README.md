@@ -60,6 +60,8 @@ The eight-slide English public edition covers the five studies, credits all six 
 
 [![Seminar slide comparing ECG waveform error and pole magnitude for four Butterworth prototypes](assets/ecg-order-selection-slide.png)](seminar/Digital-Signal-Processing-Seminar.pdf)
 
+The [finite-inverse equalization worked example](seminar/Finite-Inverse-Equalization.pdf) expands the Topic 3 presentation. It derives all samples for the three tested lengths and explains the residual tail and white-noise gain. The [editable Typst source](seminar/Finite-Inverse-Equalization.typ) compiles from the repository root with `typst compile --root . seminar/Finite-Inverse-Equalization.typ`.
+
 ### Coursework reports
 
 The first two reports document Luong Hai Long’s individual work. The sampling report retains its submitted Vietnamese text. The six-member group completed the transform and filter-design reports.
