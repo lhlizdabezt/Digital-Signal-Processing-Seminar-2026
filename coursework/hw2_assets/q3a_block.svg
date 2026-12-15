@@ -1,28 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="280" viewBox="0 0 850 280">
-<style>text{font-family:"Times New Roman",serif;font-size:18px;fill:#111827}.small{font-size:15px}.label{font-style:italic;font-size:20px}.axis{stroke:#374151;stroke-width:1.6}.grid{stroke:#e5e7eb;stroke-width:1}.stem{stroke:#111827;stroke-width:2.2}.dot{fill:#111827}.zero{fill:#ffffff;stroke:#111827;stroke-width:1.8}.box{fill:#f8fafc;stroke:#1f2937;stroke-width:1.5;rx:6;ry:6}.gain{fill:#eff6ff;stroke:#1d4ed8;stroke-width:1.5;rx:6;ry:6}.sum{fill:#ffffff;stroke:#111827;stroke-width:1.6}.wire{stroke:#111827;stroke-width:1.8;fill:none}</style>
-<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#111827"/></marker></defs>
-<rect width="850" height="280" fill="white"/>
-<text x="425" y="28" text-anchor="middle">Q3(a): y[n] = y[n-1] + 0.5x[n] - 2x[n-1]</text>
-<text x="35" y="100" text-anchor="middle">x[n]</text>
-<path class="wire" d="M60,100 L150,100" marker-end="url(#arrow)"/>
-<rect class="gain" x="150" y="78" width="72" height="44"/>
-<text x="186.0" y="106.0" text-anchor="middle">0.5</text>
-<path class="wire" d="M222,100 L478,100" marker-end="url(#arrow)"/>
-<path class="wire" d="M95,100 L95,172 L150,172" marker-end="url(#arrow)"/>
-<rect class="box" x="150" y="150" width="80" height="44"/>
-<text x="190.0" y="178.0" text-anchor="middle">z<tspan baseline-shift="super" font-size="13">-1</tspan></text>
-<path class="wire" d="M230,172 L292,172" marker-end="url(#arrow)"/>
-<rect class="gain" x="292" y="150" width="72" height="44"/>
-<text x="328.0" y="178.0" text-anchor="middle">-2</text>
-<path class="wire" d="M364,172 L478,172" marker-end="url(#arrow)"/>
-<circle class="sum" cx="530" cy="136" r="20"/>
-<text x="530" y="142" text-anchor="middle">+</text>
-<path class="wire" d="M478,100 L478,172 M478,136 L510,136" marker-end="url(#arrow)"/>
-<path class="wire" d="M550,136 L790,136" marker-end="url(#arrow)"/>
-<text x="815" y="142">y[n]</text>
-<path class="wire" d="M670,136 L670,232 L355,232 L355,216" marker-end="url(#arrow)"/>
-<rect class="box" x="315" y="194" width="80" height="44"/>
-<text x="355.0" y="222.0" text-anchor="middle">z<tspan baseline-shift="super" font-size="13">-1</tspan></text>
-<path class="wire" d="M315,216 L255,216 L255,136 L478,136"/>
-<text class="small" x="405" y="223">feedback y[n-1]</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<title>y[n] = y[n-1] + 0.5 x[n] - 2 x[n-1]</title>
+<rect width="900" height="300" fill="white"/>
+<text x="450" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">y[n] = y[n-1] + 0.5 x[n] - 2 x[n-1]</text>
+<text x="40" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">x[n]</text>
+<polyline points="75,85 193,85" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="193,85 181,80 181,90" fill="#132e43"/>
+<circle cx="125" cy="85" r="4" fill="#132e43"/>
+<rect x="193" y="62" width="90" height="46" rx="4" fill="#e2f4ed" stroke="#205567" stroke-width="2"/>
+<text x="238" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">0.5</text>
+<polyline points="283,85 590,85 590,138" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="590,138 595,126 585,126" fill="#132e43"/>
+<polyline points="125,85 125,160 193,160" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="193,160 181,155 181,165" fill="#132e43"/>
+<rect x="193" y="137" width="90" height="46" rx="4" fill="#e8f1f6" stroke="#205567" stroke-width="2"/>
+<text x="238" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">z<tspan dy="-8" font-size="15">-1</tspan></text>
+<polyline points="283,160 360,160" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="360,160 348,155 348,165" fill="#132e43"/>
+<rect x="360" y="137" width="90" height="46" rx="4" fill="#e2f4ed" stroke="#205567" stroke-width="2"/>
+<text x="405" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">-2</text>
+<polyline points="450,160 568,160" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="568,160 556,155 556,165" fill="#132e43"/>
+<circle cx="590" cy="160" r="22" fill="#fff" stroke="#205567" stroke-width="2"/>
+<text x="590" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">+</text>
+<polyline points="612,160 820,160" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="820,160 808,155 808,165" fill="#132e43"/>
+<circle cx="765" cy="160" r="4" fill="#132e43"/>
+<text x="855" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">y[n]</text>
+<polyline points="765,160 765,255 720,255" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="720,255 732,260 732,250" fill="#132e43"/>
+<rect x="630" y="232" width="90" height="46" rx="4" fill="#e8f1f6" stroke="#205567" stroke-width="2"/>
+<text x="675" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#132e43">z<tspan dy="-8" font-size="15">-1</tspan></text>
+<polyline points="630,255 590,255 590,182" fill="none" stroke="#132e43" stroke-width="2.1"/>
+<polygon points="590,182 585,194 595,194" fill="#132e43"/>
 </svg>

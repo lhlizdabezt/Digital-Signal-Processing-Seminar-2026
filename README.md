@@ -8,7 +8,7 @@
   <a href="https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/actions/workflows/validate.yml"><img alt="Repository validation" src="https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/actions/workflows/validate.yml/badge.svg"></a>
 </p>
 
-A six-person team at the University of Science, VNU-HCM, used MATLAB and Jupyter to study speech commands, musical notes, equalization, audio filters and ECG interference. Each study links its code to a report and the available outputs. The [verification notes](#verification) distinguish recorded results from the live microphone experiment.
+A six-person team at the University of Science, VNU-HCM, used MATLAB and Jupyter to study speech commands, musical notes, equalization, audio filters, and ECG interference. Each study links its code to a report and the available outputs. The [verification notes](#verification) distinguish recorded results from the live microphone experiment.
 
 ## Project overview
 
@@ -42,7 +42,9 @@ A six-person team at the University of Science, VNU-HCM, used MATLAB and Jupyter
 |-- 04_Audio_Low_Pass_Filter/
 |-- 05_ECG_Notch_Filter/
 |-- assets/
+|-- coursework/
 |-- docs/
+|-- seminar/
 `-- scripts/
 ```
 
@@ -58,7 +60,13 @@ The [finite-inverse equalization worked example](seminar/Finite-Inverse-Equaliza
 
 ### Coursework reports
 
-The first two reports document Luong Hai Long’s individual work. The sampling report retains its submitted Vietnamese text. The six-member group completed the transform and filter-design reports.
+The [Group 3 workbook](coursework/Group-3-Discrete-Time-Systems.pdf) covers the first three assignments in one English edition. Its [Word file](coursework/Group-3-Discrete-Time-Systems.docx) contains editable equations, 16 figures, and a worked check on the output indices of a convolution. To reproduce that check, start with the first nonzero input and impulse-response samples on page 16. Their indices add to −3. The example on page 19 shows why the output at index 2 vanishes.
+
+![Three delays and three weighted inputs feeding two adders](coursework/hw2_assets/q3b_block.svg)
+
+In Homework 2, Problem 3(b), the filter takes samples at delays 0, 1, and 3. The second delay passes the sample to the third stage without adding it to the output.
+
+The first two reports below document Luong Hai Long’s individual work. The sampling report retains its submitted Vietnamese text. The six-member group completed the transform and filter-design reports.
 
 | Report | Topics | Editable source |
 | --- | --- | --- |

@@ -1,3 +1,9 @@
+# Digital Signal Processing Seminar v1.0.9
+
+- Added Group 3’s [19-page workbook](coursework/Group-3-Discrete-Time-Systems.pdf) and [editable Word edition](coursework/Group-3-Discrete-Time-Systems.docx). The public copy omits the student roster.
+- Redrew the three signal-flow diagrams in Homework 2 to show the tap positions, gains, and direction of each feedback path. The individual report and workbook now use the same signal-flow diagrams.
+- Added a worked check for the zero at index 2 in Homework 3, Problem 3(c). The repository checks now cover the workbook’s native equations and embedded figures.
+
 # Digital Signal Processing Seminar v1.0.8
 
 The Homework 3 supplement now appears in the [coursework index](README.md#coursework-reports). Its two-page report, editable Typst file and Python checks are available in the [same folder](coursework/homework-03). GitHub Actions runs the arithmetic checks on every change to the main branch.

@@ -1,16 +1,14 @@
 #let student = (
   name: "Luong Hai Long",
-  id: "Withheld",
-  university_top: "VIET NAM NATIONAL UNIVERSITY HO CHI MINH CITY",
+  university_top: "VIETNAM NATIONAL UNIVERSITY HO CHI MINH CITY",
   university_name: "UNIVERSITY OF SCIENCE",
   faculty: "FACULTY OF ELECTRONICS AND TELECOMMUNICATIONS",
   course: "DIGITAL SIGNAL PROCESSING",
   homework: "HOMEWORK #2",
-  class_name: "22DTV_CLC1",
   city_time: "Ho Chi Minh City, May 2026",
 )
 
-#set document(title: student.homework, author: student.name)
+#set document(title: "Discrete-Time Signals and Systems", author: student.name)
 #set page(
   paper: "a4",
   margin: (top: 2cm, bottom: 2cm, left: 2.5cm, right: 2cm),
@@ -79,7 +77,7 @@
   breakable: false,
 )
 
-#let statement(body) = callout([Problem statement.], body)
+#let statement(body) = callout([Problem statement.], body, breakable: false)
 
 #let sample_table(..rows) = table(
   columns: (3.0cm, 3.0cm),
@@ -153,8 +151,6 @@
             columns: (4.2cm, 0.28cm, 1fr),
             row-gutter: 0.18cm,
             [Student], [:], [#student.name],
-            [Student ID], [:], [#student.id],
-            [Class], [:], [#student.class_name],
             [Course], [:], [#student.course],
           )
 
@@ -290,6 +286,7 @@ $
   $x[-1] = 1$, $x[1] = -2$, $x[4] = 5$, and $x[n] = 0$ for all other integer $n$.
 ]
 
+#pagebreak(weak: true)
 == Problem 1(c)
 
 #statement[
@@ -358,6 +355,7 @@ $
   $x[n] = delta[n-1] - delta[n-2] + delta[n-4] - delta[n-5]$.
 ]
 
+#pagebreak(weak: true)
 == Problem 2(b)
 
 #statement[
@@ -555,6 +553,7 @@ Both expressions are identical.
   The system $y[n] = -5x[n-10]$ is time-invariant.
 ]
 
+#pagebreak(weak: true)
 == Problem 5(b)
 
 #statement[
@@ -603,14 +602,8 @@ $
   n^2 - n_0 != (n-n_0)^2 = n^2 - 2 n n_0 + n_0^2.
 $
 
-Thus the shifted-input response is not the delayed version of the original response.
-
 #final_answer[
-  The system $y[n] = 4x[n^2]$ is time-varying.
-]
-
-#final_answer[
-  Among the three systems in Problem 5, only $y[n] = -5x[n-10]$ is time-invariant.
+  The system $y[n] = 4x[n^2]$ is time-varying. Only part (a) is time-invariant.
 ]
 
 = PROBLEM 6 - CAUSALITY

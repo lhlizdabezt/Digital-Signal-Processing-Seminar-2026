@@ -7,6 +7,8 @@ import re
 import struct
 import sys
 import wave
+import zipfile
+from xml.etree import ElementTree
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -15,6 +17,13 @@ ROOT = Path(__file__).resolve().parents[1]
 GITHUB_FILE_LIMIT = 100 * 1024 * 1024
 
 REQUIRED_FILES = (
+    "coursework/Group-3-Discrete-Time-Systems.docx",
+    "coursework/Group-3-Discrete-Time-Systems.pdf",
+    "coursework/Discrete-Time-Signals-and-Systems.typ",
+    "coursework/Discrete-Time-Signals-and-Systems.pdf",
+    "coursework/hw2_assets/q3a_block.svg",
+    "coursework/hw2_assets/q3b_block.svg",
+    "coursework/hw2_assets/q3c_block.svg",
     "coursework/homework-03/check_examples.py",
     "coursework/homework-03/Impulse-Response-Convolution-and-Stability.pdf",
     "coursework/homework-03/Impulse-Response-Convolution-and-Stability.typ",
@@ -168,9 +177,36 @@ def check_readme_assets(errors: list[str]) -> None:
             errors.append(f"Invalid GIF dimensions in {path.relative_to(ROOT)}")
 
 
+def check_workbook(errors: list[str]) -> None:
+    """Verify the public edition retains editable math and self-contained figures."""
+    path = ROOT / "coursework/Group-3-Discrete-Time-Systems.docx"
+    math = "{http://schemas.openxmlformats.org/officeDocument/2006/math}"
+    drawing = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+    try:
+        with zipfile.ZipFile(path) as archive:
+            doc = ElementTree.fromstring(archive.read("word/document.xml"))
+            if len(list(doc.iter(math + "oMath"))) != 351:
+                errors.append("Unexpected editable math count in the Group 3 workbook.")
+            if len(list(doc.iter(drawing + "blip"))) != 16:
+                errors.append("Expected 16 illustrations in the Group 3 workbook.")
+            if archive.testzip() is not None:
+                errors.append("The workbook has a damaged ZIP entry.")
+            for name in archive.namelist():
+                if name.endswith(".rels"):
+                    for link in ElementTree.fromstring(archive.read(name)):
+                        if link.get("TargetMode") == "External":
+                            errors.append(f"External link in workbook part {name}.")
+                        if link.get("Type", "").endswith("/image"):
+                            if "word/" + link.get("Target", "") not in archive.namelist():
+                                errors.append("Missing embedded workbook figure.")
+    except (KeyError, OSError, zipfile.BadZipFile, ElementTree.ParseError) as exc:
+        errors.append(f"Cannot read the Group 3 workbook: {exc}")
+
+
 def main() -> int:
     errors: list[str] = []
     check_required_files(errors)
+    check_workbook(errors)
     check_file_hygiene(errors)
     check_notebook(errors)
     check_wav_files(errors)
