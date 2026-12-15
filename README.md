@@ -1,20 +1,14 @@
 # Digital Signal Processing Seminar 2026
 
 <p align="center">
-  <img src="assets/dsp-seminar-hero.svg" alt="Digital Signal Processing Seminar 2026: five verified MATLAB and Jupyter studies" width="100%">
+  <img src="assets/dsp-seminar-hero.svg" alt="Digital Signal Processing Seminar 2026: five MATLAB and Jupyter studies" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/actions/workflows/validate.yml"><img alt="Repository validation" src="https://github.com/lhlizdabezt/Digital-Signal-Processing-Seminar-2026/actions/workflows/validate.yml/badge.svg"></a>
-  <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-R2024a-0076A8?logo=mathworks&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-notebook-F37626?logo=jupyter&logoColor=white">
-  <img alt="Project status" src="https://img.shields.io/badge/status-complete-1F6F5C">
 </p>
 
-This repository documents five course-aligned digital signal processing studies completed by a six-member seminar team at VNUHCM - University of Science. It combines MATLAB implementations, one executed Jupyter notebook, reproducible data, generated figures, audio evidence, and reviewed English reports.
-
-The repository is a coursework record, not a production DSP library. Claims are limited to the supplied teaching material, source files, generated outputs, and checks described in [Verification](#verification).
+A six-person team at the University of Science, VNU-HCM, used MATLAB and Jupyter to study speech commands, musical notes, equalization, audio filters and ECG interference. Each study links its code to a report and the available outputs. The [verification notes](#verification) distinguish recorded results from the live microphone experiment.
 
 ## Project overview
 
@@ -70,10 +64,11 @@ The first two reports document Luong Hai Long’s individual work. The sampling 
 | --- | --- | --- |
 | [Sampling and Aliasing](coursework/Sampling-and-Aliasing.pdf) | Nyquist rate, signed alias frequency, and ideal reconstruction | [Typst](coursework/Sampling-and-Aliasing.typ) |
 | [Discrete-Time Signals and Systems](coursework/Discrete-Time-Signals-and-Systems.pdf) | Shifted impulses, difference equations, block diagrams, linearity, time invariance, and causality | [Typst](coursework/Discrete-Time-Signals-and-Systems.typ) and [diagrams](coursework/hw2_assets) |
+| [Impulse Response, Convolution, and Stability](coursework/homework-03/Impulse-Response-Convolution-and-Stability.pdf) | Group 3 solutions to four problems on impulse responses, sequence shifts, convolution and stability | [Typst](coursework/homework-03/Impulse-Response-Convolution-and-Stability.typ) and [Python checks](coursework/homework-03/check_examples.py) |
 | [Discrete-Time Fourier and z-Transforms](coursework/Discrete-Time-Fourier-and-z-Transforms.pdf) | DTFT, DFT, radix-2 FFT, circular convolution, regions of convergence, and causal stability | [Word with editable equations](coursework/Discrete-Time-Fourier-and-z-Transforms.docx) and [figure script](coursework/build_transform_figures.py) |
 | [FIR and IIR Filter Design](coursework/FIR-and-IIR-Filter-Design.pdf) | Windowed FIR coefficients, Butterworth prototypes, bilinear transformation, prewarping, and pole stability | [Word with editable equations](coursework/FIR-and-IIR-Filter-Design.docx) and [response checks](coursework/build_filter_figure.py) |
 
-Use `typst compile` with the source paths in the table to rebuild the individual reports. Open the group reports in Microsoft Word to edit their equations. Use the PDFs as the page-layout reference.
+To check Homework 3, run `python coursework/homework-03/check_examples.py` from the repository root. The [reproduction notes](coursework/homework-03) explain the sequence origins and test cases. Use `typst compile` with the source paths in the table to rebuild the Typst reports. Open the group reports in Microsoft Word to edit their equations. The PDFs preserve the report layout.
 
 | Linear and circular convolution | Pole-zero analysis |
 |---|---|
@@ -107,7 +102,7 @@ python coursework/build_filter_figure.py
 2. Open one numbered topic directory in MATLAB.
 3. Run its `TopicXX_*.m` file.
 4. Compare the generated files in `outputs/` with the checked-in evidence.
-5. Read the matching PDF for assumptions, equations, parameters, and interpretation.
+5. Compare the model assumptions, parameter values and results with the matching PDF.
 
 Example:
 
@@ -140,12 +135,12 @@ The repository check validates required artifacts, notebook JSON, WAV readabilit
 python scripts/verify_repository.py
 ```
 
-The technical review boundary is explicit:
+The recorded checks cover the following cases.
 
 - Topics 2 through 5 were regenerated from the supplied inputs during submission review.
 - Topic 1 is an interactive microphone experiment and must be repeated on the user's machine.
 - A December 2026 run in MATLAB R2025b completed Topics 3–5 from the checked-in scripts and inputs. The run reproduced the leading pilot-equalized samples, the first-order audio coefficient comparison, and the ECG prototype order comparison.
-- The GitHub workflow checks repository integrity. It does not claim MATLAB numerical equivalence.
+- GitHub Actions checks the repository files and Homework 3 calculations. MATLAB output requires a separate run.
 
 See [docs/VERIFICATION.md](docs/VERIFICATION.md) for the detailed checklist and known limits.
 

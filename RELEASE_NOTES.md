@@ -1,3 +1,7 @@
+# Digital Signal Processing Seminar v1.0.8
+
+The Homework 3 supplement now appears in the [coursework index](README.md#coursework-reports). Its two-page report, editable Typst file and Python checks are available in the [same folder](coursework/homework-03). GitHub Actions runs the arithmetic checks on every change to the main branch.
+
 # Digital Signal Processing Seminar v1.0.7
 
 - Published a two-page worked example adapted from the team's July 2026 seminar presentation. It derives the complete Topic 3 outputs for three finite inverse lengths and separates finite-filter stability from stability of the exact causal inverse.

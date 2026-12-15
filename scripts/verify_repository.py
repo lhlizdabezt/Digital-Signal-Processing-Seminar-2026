@@ -15,6 +15,10 @@ ROOT = Path(__file__).resolve().parents[1]
 GITHUB_FILE_LIMIT = 100 * 1024 * 1024
 
 REQUIRED_FILES = (
+    "coursework/homework-03/check_examples.py",
+    "coursework/homework-03/Impulse-Response-Convolution-and-Stability.pdf",
+    "coursework/homework-03/Impulse-Response-Convolution-and-Stability.typ",
+    "coursework/homework-03/README.md",
     "00_Master_Report/Final_Seminar_2026_Master_Report.docx",
     "00_Master_Report/Final_Seminar_2026_Master_Report.pdf",
     "coursework/Discrete-Time-Fourier-and-z-Transforms.docx",

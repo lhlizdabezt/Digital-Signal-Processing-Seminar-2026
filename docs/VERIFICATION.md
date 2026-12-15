@@ -25,7 +25,7 @@ The repository contains the clean submission artifacts for five seminar topics. 
 5. Validate PNG signatures and positive image dimensions.
 6. Detect common credential and private-key filenames.
 
-The GitHub Actions workflow runs the same check on every push and pull request.
+The workflow checks the files on pushes to the main branch and on pull requests. It also runs [the Homework 3 verification script](../coursework/homework-03/check_examples.py). The script uses rational arithmetic to check 32 samples per recurrence, six sequence transformations, four convolution examples and five stability classifications.
 
 ## Public-release privacy review
 

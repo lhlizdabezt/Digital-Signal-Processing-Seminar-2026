@@ -24,3 +24,5 @@ jobs:
       - name: Validate required artifacts
         run: python scripts/verify_repository.py
 
+      - name: Check Homework 3 with exact arithmetic
+        run: python coursework/homework-03/check_examples.py
